@@ -1276,6 +1276,7 @@ public class Host {
      */
     private static void trimGpuAndHwui(int hwuiLevel, HwRenderer hw) {
       dev.apksim.gpu.GpuBitmaps.trim();
+      dev.apksim.video.GraphicFrame.trim();
       if (hw != null) hw.trimIdleSurface();
       android.graphics.HardwareRenderer.trimMemory(hwuiLevel);
     }
