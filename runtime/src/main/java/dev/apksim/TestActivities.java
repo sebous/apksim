@@ -1578,6 +1578,7 @@ public final class TestActivities {
       Instrumentation.ActivityResult r = super.execStartActivity(who, contextThread, token, target, intent, requestCode, options);
       Restarts.started(intent);
       AppTasks.requested(intent, who);
+      Permissions.asked(who, target, intent, requestCode);
       return r;
     }
 
